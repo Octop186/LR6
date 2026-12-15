@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>sql/queries.sql</file>
+        <file>sql/query_titles.txt</file>
+    </qresource>
+</RCC>
